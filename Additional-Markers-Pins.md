@@ -1,5 +1,3 @@
-# About additional Markers/Pins
-
 You can add additional markers to the map. To do that, you have to define
 
 * **where** the marker should be posioned,
