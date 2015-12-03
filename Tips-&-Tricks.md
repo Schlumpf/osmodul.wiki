@@ -36,6 +36,6 @@ Now you have to switch to your article and create something like this in your te
 
     <span onclick="map87.panTo(marker87.getLatLng()); map87.setZoom(17);">Sydney</span>
     
-Replace map87 and marker87 by your variable names. Here the zoom level is set to 17. To get closer, choose a larger zoom level. Allowed Levels are 1-18.
+Replace map87 and marker87 by your variable names. Here the zoom level is set to 17. To get closer, choose a larger zoom level. Allowed Levels are 1-20.
 
 That's all. Click to "Sydney" and you will fly over the map to your marker.
