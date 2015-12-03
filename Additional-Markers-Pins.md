@@ -67,27 +67,27 @@ These three "parameters" of the markers can specified seperatly in three text bo
 
 ## Standard marker without popup
 
-**Markers:** `#onlypin{(49.593735,18.012013),,};`
-**Custom styles:**
-**Popups:**
+* **Markers:** `#onlypin{(49.593735,18.012013),,};`
+* **Custom styles:**
+* **Popups:**
 
 ## Standard marker with popup
 
-**Markers:** `#onlypin{(49.593735,18.012013),,{#popup,click}};`
-**Custom styles:**
-**Popups:** `#popup{Hello World};`
+* **Markers:** `#onlypin{(49.593735,18.012013),,{#popup,click}};`
+* **Custom styles:**
+* **Popups:** `#popup{Hello World};`
 
 ## Custom marker without popup
 
-**Markers:** `#onlypin{(49.593735,18.012013),#custom,};`
-**Custom styles:** `#custom{"images/banners/osmbanner1.png", (24x24), "", (0x0), (12x24), (0x-20)};`
-**Popups:**
+* **Markers:** `#onlypin{(49.593735,18.012013),#custom,};`
+* **Custom styles:** `#custom{"images/banners/osmbanner1.png", (24x24), "", (0x0), (12x24), (0x-20)};`
+* **Popups:**
 
 ## Custom marker with popup
 
-**Markers:** `#onlypin{(49.593735,18.012013),#custom,{#popup,click}};`
-**Custom styles:** `#onlypin{(49.593735,18.012013),#custom,{#popup,click}};`
-**Popups:** `#popup{Hello World};`
+* **Markers:** `#onlypin{(49.593735,18.012013),#custom,{#popup,click}};`
+* **Custom styles:** `#custom{"images/banners/osmbanner1.png", (24x24), "", (0x0), (12x24), (0x-20)};`
+* **Popups:** `#popup{Hello World};`
 
 
 
