@@ -34,8 +34,13 @@ You will notice the magic number "87" in this code. You will have another number
 
 Now you have to switch to your article and create something like this in your text:
 ```html
-<span onclick="map87.panTo(marker87.getLatLng()); map87.setZoom(17);">Sydney</span>
+<span onclick="map87.setView(marker87.getLatLng(), 17);">Sydney</span>
 ```
-Replace map87 and marker87 by your variable names. Here the zoom level is set to 17. To get closer, choose a larger zoom level. Allowed Levels are 1-20.
+Replace `map87` and `marker87` by your variable names. Here the zoom level is set to `17`. To get closer, choose a larger zoom level. Allowed Levels are 1-20.
 
 That's all. Click to "Sydney" and you will fly over the map to your marker.
+
+##  :heavy_exclamation_mark: Snare
+Joomla's TinyMCE editor strips down the HTML-code and removes the `span`-Element. So the click action has gone. The only way to avoid this, is to deactivate the editor in joomla's user settings. After writing saving the code, the editor can be used again. But on every use on an article with this code, it will removed.
+
+If someone has a better solution, please tell me.
